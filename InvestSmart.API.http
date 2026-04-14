@@ -1,0 +1,6 @@
+@InvestSmart.API_HostAddress = http://localhost:5176
+
+GET {{InvestSmart.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
