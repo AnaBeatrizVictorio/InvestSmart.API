@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\InvestSmart.API.props" />
-</Project>
